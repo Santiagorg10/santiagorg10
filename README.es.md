@@ -19,7 +19,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=7aa2f7&center=true&vCenter=true&width=680&lines=Construyendo+un+ERP+completo+desde+cero+%F0%9F%8F%97%EF%B8%8F;336+tablas+%C2%B7+1.327+endpoints+%C2%B7+cero+migraciones+Alembic;Python+%7C+FastAPI+%7C+React+%7C+React+Native+%7C+Docker;Telemetr%C3%ADa+de+flota+%C2%B7+CI%2FCD+propio+%C2%B7+IA+on-premise;CAD+param%C3%A9trico+en+Fusion+360+%F0%9F%90%BE;Piloto+FPV+freestyle+%F0%9F%9A%81+%C2%B7+Betaflight+%C2%B7+ajuste+de+PID;Estudiante+de+Ingenier%C3%ADa+Aeron%C3%A1utica+%E2%9C%88%EF%B8%8F;Medell%C3%ADn%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=7aa2f7&center=true&vCenter=true&width=680&lines=Construyendo+un+ERP+completo+desde+cero+%F0%9F%8F%97%EF%B8%8F;336+tablas+%C2%B7+1.533+endpoints+%C2%B7+cero+migraciones+Alembic;Python+%7C+FastAPI+%7C+React+%7C+React+Native+%7C+Docker;Telemetr%C3%ADa+de+flota+%C2%B7+CI%2FCD+propio+%C2%B7+IA+on-premise;CAD+param%C3%A9trico+en+Fusion+360+%F0%9F%90%BE;Piloto+FPV+freestyle+%F0%9F%9A%81+%C2%B7+Betaflight+%C2%B7+ajuste+de+PID;Estudiante+de+Ingenier%C3%ADa+Aeron%C3%A1utica+%E2%9C%88%EF%B8%8F;Medell%C3%ADn%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" />
 </div>
 
 ---
@@ -68,18 +68,16 @@ la auditabilidad importan más que ir rápido.
 <table>
   <tr>
     <td align="center"><img src="https://img.shields.io/badge/336-Tablas%20PostgreSQL-7aa2f7?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/1.327-Endpoints%20REST-bb9af7?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/68-Routers%20FastAPI-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/1.533-Endpoints%20REST-bb9af7?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/78-Routers%20FastAPI-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/370-M%C3%B3dulos%20React%20%2B%20TS-ff9e64?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/195K-L%C3%ADneas%20de%20Python-7dcfff?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/372-Hooks%20Auto--Reparaci%C3%B3n-f7768e?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/767-M%C3%B3dulos%20React%20%2B%20TS-ff9e64?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/416K-L%C3%ADneas%20de%20Python-7dcfff?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/540%2B-Hooks%20Auto--Reparaci%C3%B3n-f7768e?style=for-the-badge&labelColor=1a1b27" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/38-M%C3%B3dulos%20RBAC-e0af68?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/2.200%2B-Tests%20de%20Backend-7aa2f7?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/Cero-Migraciones%20Alembic-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center" colspan="3"><img src="https://img.shields.io/badge/41-M%C3%B3dulos%20RBAC-e0af68?style=for-the-badge&labelColor=1a1b27" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Cero-Migraciones%20Alembic-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
   </tr>
 </table>
 
@@ -92,9 +90,11 @@ la auditabilidad importan más que ir rápido.
 Algunas piezas con las que quedé contento:
 
 - **Firma electrónica** — 25 tipos de documento firmables a través de un solo motor de despacho, con niveles OTP / PIN / biométrico y sellado de tiempo RFC 3161, dimensionados según el criterio de proporcionalidad del Decreto 2364/2012.
-- **FUEC y verificación en vía** — los documentos de viaje generan un consecutivo de 21 dígitos según la fórmula del MinTransporte, a prueba de carreras mediante advisory locks, e imprimen un QR que un control policial puede validar sin credenciales de la plataforma.
+- **FUEC y verificación en vía** — los documentos de viaje generan un consecutivo de 21 dígitos según la fórmula del MinTransporte, a prueba de carreras mediante advisory locks, e imprimen un QR que un control policial puede validar sin credenciales de la plataforma. Antes de emitir uno, la pantalla ahora dice qué falta.
 - **Integridad histórica** — los registros que la ley colombiana exige conservar no se pueden borrar; los endpoints de listado serializan snapshots anidados, así que archivar un padre nunca vacía el historial que lo referenciaba.
-- **RBAC de confianza cero** — un test censo permanente clasifica los 1.327 endpoints y mantiene en exactamente cero los que no están protegidos.
+- **RBAC de confianza cero** — un test censo permanente clasifica todos los endpoints y mantiene en exactamente cero los que no están protegidos.
+- **En la vía** — la app del conductor sigue funcionando sin señal: los reportes y las fotos esperan en el celular y salen cuando vuelve. Un SOS le llega de inmediato a la oficina, y cada cliente sigue sus propios buses en un mapa del día.
+- **Traer el historial** — las hojas de Excel, las carpetas compartidas y los sistemas anteriores entran con cargadores que primero hacen un ensayo y solo escriben cuando los conteos cuadran. Todavía en curso.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -106,7 +106,7 @@ Algunas piezas con las que quedé contento:
 
 </div>
 
-> El borde de dispositivo Teltonika FMC125, un motor Traccar desacoplado, una consola de operador bifurcada, una PWA para pasajeros con push de llegada en segundo plano, y un servicio FastAPI delgado para cotización de peajes, rondas de ruta y ETAs que siguen la vía. Un contrato de telemetría congelado y versionado es lo que consume el ERP. Además, una pequeña herramienta de solo lectura que revisa los cambios de configuración de los rastreadores contra una lista blanca.
+> El borde de dispositivo Teltonika FMC125, un motor Traccar desacoplado, una consola de operador bifurcada, una PWA para pasajeros con push de llegada en segundo plano, y un servicio FastAPI delgado para cotización de peajes, rondas de ruta y ETAs que siguen la vía. Un contrato de telemetría congelado y versionado es lo que consume el ERP. Un evento de la cámara a bordo ahora llega como foto y clip corto, y se revisa dentro del ERP. Además, una pequeña herramienta de solo lectura que revisa los cambios de configuración de los rastreadores contra una lista blanca.
 
 <div align="center">
 
@@ -117,7 +117,7 @@ Algunas piezas con las que quedé contento:
 ![PWA](https://img.shields.io/badge/PWA%20%C2%B7%20Push-1a1b27?style=flat-square&logo=pwa&logoColor=bb9af7)
 ![Valhalla](https://img.shields.io/badge/Ruteo%20Valhalla-1a1b27?style=flat-square&logoColor=ff9e64)
 
-<sub>Hardware validado en banco · la app corre sobre una flota sintética mientras el ingreso a producción pasa su aprobación · 1.226 commits</sub>
+<sub>Nuestros rastreadores y la cámara siguen en banco · la flota real ya está en el mapa, por medio del proveedor de GPS actual · 4.606 commits</sub>
 
 </div>
 
@@ -127,7 +127,7 @@ Algunas piezas con las que quedé contento:
 
 </div>
 
-> La capa operativa que despliega todos los demás proyectos. Woodpecker CI con aislamiento Docker-in-Docker, ingreso por Cloudflare Tunnel para que nada necesite un puerto público, escaneo Trivy antes de publicar, SBOM con Syft y firma con cosign. Es el único publicador de las imágenes de la plataforma.
+> La capa operativa que despliega todos los demás proyectos. Woodpecker CI con aislamiento Docker-in-Docker, ingreso por Cloudflare Tunnel para que nada necesite un puerto público, escaneo Trivy antes de publicar, SBOM con Syft y firma con cosign. Es el único publicador de las imágenes de la plataforma. Cada cambio sigue el mismo camino: pruebas en nuestro propio CI y después un despliegue por script, con registro de ambos.
 
 <div align="center">
 
@@ -138,7 +138,7 @@ Algunas piezas con las que quedé contento:
 ![cosign](https://img.shields.io/badge/Syft%20SBOM%20%C2%B7%20cosign-1a1b27?style=flat-square&logoColor=7dcfff)
 ![Grafana](https://img.shields.io/badge/Prometheus%20%C2%B7%20Grafana-1a1b27?style=flat-square&logo=grafana&logoColor=ff9e64)
 
-<sub>Operativa · cuatro repos integrados · 1.749 commits</sub>
+<sub>Operativa · siete repos integrados · 6.347 commits</sub>
 
 </div>
 
@@ -148,7 +148,7 @@ Algunas piezas con las que quedé contento:
 
 </div>
 
-> La capa de IA de Plataforma VIA, y el proyecto del que más estoy aprendiendo en este momento. Inferencia local y un pipeline Graph-RAG sobre la bóveda documental regulada de la empresa, detrás de un gateway con llaves acotadas y una compuerta de cuarentena de PII en cada ingesta. Estos datos no pueden salir del edificio, así que construí la alternativa local en vez de llamar a una API en la nube — y documenté cada paso como infraestructura, no como experimentos.
+> La capa de IA de Plataforma VIA, y el proyecto del que más estoy aprendiendo en este momento. Inferencia local y un pipeline Graph-RAG sobre la bóveda documental regulada de la empresa, detrás de un gateway con llaves acotadas y una compuerta de cuarentena de PII en cada ingesta. Estos datos no pueden salir del edificio, así que construí la alternativa local en vez de llamar a una API en la nube — y documenté cada paso como infraestructura, no como experimentos. La primera versión ya está retirada; la nueva se construye cada noche y solo publica si pasa su propio examen, que incluye preguntas en las que tiene que admitir que no sabe.
 
 <div align="center">
 
@@ -161,7 +161,7 @@ Algunas piezas con las que quedé contento:
 ![bge-m3](https://img.shields.io/badge/bge--m3%20embeddings-1a1b27?style=flat-square&logoColor=7dcfff)
 ![LiteLLM](https://img.shields.io/badge/Gateway%20LiteLLM-1a1b27?style=flat-square&logoColor=ff9e64)
 
-<sub>Inferencia y recuperación funcionando · conectándola al copiloto de la plataforma · 285 commits</sub>
+<sub>Inferencia funcionando · nueva recuperación en pruebas nocturnas · conectándola al copiloto de la plataforma · 2.735 commits</sub>
 
 </div>
 
@@ -171,7 +171,7 @@ Algunas piezas con las que quedé contento:
 
 </div>
 
-> Sacar el correo y el calendario de la empresa del precio por usuario, para que todos puedan tener cuenta — con el tiempo también los conductores. Autoalojado, y el dominio en vivo queda intacto hasta que el cambio esté probado.
+> Sacar el correo y el calendario de la empresa del precio por usuario, para que todos puedan tener cuenta — con el tiempo también los conductores. Autoalojado, y el dominio en vivo queda intacto hasta que el cambio esté probado. En el laboratorio ya envía, recibe, comparte calendarios y se restauró desde su propia copia de seguridad.
 
 <div align="center">
 
@@ -179,7 +179,7 @@ Algunas piezas con las que quedé contento:
 ![DNS](https://img.shields.io/badge/SPF%20%C2%B7%20DKIM%20%C2%B7%20DMARC-1a1b27?style=flat-square&logoColor=9ece6a)
 ![Linux](https://img.shields.io/badge/VPS%20Linux-1a1b27?style=flat-square&logo=linux&logoColor=e0af68)
 
-<sub>Fase de cimientos · nada en vivo todavía · 177 commits</sub>
+<sub>Fase de cimientos · nada en vivo todavía · 2.065 commits</sub>
 
 </div>
 
@@ -189,7 +189,7 @@ Algunas piezas con las que quedé contento:
 
 </div>
 
-> Mi propio hub de herramientas: una SPA React/Vite sobre una flota de modelos locales, una base de conocimiento graph-RAG, registros de fases y observabilidad de uso. Sobre todo, donde mantengo honesto mi propio flujo de trabajo.
+> Mi propio hub de herramientas: una SPA React/Vite sobre una flota de modelos locales, una base de conocimiento graph-RAG, registros de fases y observabilidad de uso. Ahora abre en una sola página: qué está corriendo, qué me está esperando y qué se quedó callado. Sobre todo, donde mantengo honesto mi propio flujo de trabajo.
 
 <div align="center">
 
@@ -198,7 +198,7 @@ Algunas piezas con las que quedé contento:
 ![LightRAG](https://img.shields.io/badge/Graph--RAG%20%2B%20BM25-1a1b27?style=flat-square&logoColor=bb9af7)
 ![Ollama](https://img.shields.io/badge/Flota%20de%20Modelos%20Locales-1a1b27?style=flat-square&logo=ollama&logoColor=ffffff)
 
-<sub>En uso diario · 1.388 commits</sub>
+<sub>En uso diario · 7.967 commits</sub>
 
 </div>
 
@@ -206,12 +206,12 @@ Algunas piezas con las que quedé contento:
 
 ## 🖧 &nbsp;Infraestructura y Operación
 
-> **Dos capas, a propósito.** Un servidor on-premise hace el cómputo — ERP, CI y la capa de IA — detrás de un Cloudflare Tunnel **sin ningún puerto público**. Un VPS de borde en el exterior hace lo que una máquina detrás del túnel no puede: tener una IP pública real, *no* compartir suerte con la energía y la fibra de la oficina, y alojar el único listener público autorizado de todo el estado — el ingreso GPS por TCP crudo de la flota, con límite de tasa y tope de conexiones.
+> **Dos capas, a propósito.** Un servidor on-premise hace el cómputo — ERP, CI y la capa de IA — detrás de un Cloudflare Tunnel **sin ningún puerto público**. Un VPS de borde en el exterior hace lo que una máquina detrás del túnel no puede: tener una IP pública real, *no* compartir suerte con la energía y la fibra de la oficina, y recibir lo que tiene que llegar desde internet, empezando por la señal GPS de la flota.
 
 | | |
 |---|---|
 | **On-premise** | Ubuntu 24.04 · micro-segmentación con OPNsense · Docker Compose · malla Tailscale · Cloudflare Tunnel + Access, SSO de GitHub, verificación HMAC de webhooks |
-| **VPS de borde** | Capa de borde público + fuera de sitio · SSH solo por llave · UFW · operación accesible únicamente por la tailnet · **monitoreo de disponibilidad fuera de la caja**, para que el monitor no muera en la misma caída que debería reportar |
+| **VPS de borde** | Una dirección pública real en el exterior · **monitoreo de disponibilidad fuera de la caja**, para que el monitor no muera en la misma caída que debería reportar · la copia de los backups fuera de sitio |
 | **Recuperación ante desastres** | **restic cifrado en cliente** cada noche hacia la caja fuera de sitio por Tailscale · **RPO ≤ 24 h · RTO ~1–2 min** — medidos en un simulacro real de restauración, no supuestos. Un backup que nunca has restaurado no es un backup |
 | **Observabilidad** | Prometheus · Grafana · Alertmanager · node-exporter · cAdvisor · Uptime-Kuma · alertas push · un latido dead-man independiente del sistema vigilado |
 | **Capacidad** | Un harness k6 que *mide* el techo real de usuarios concurrentes — saturación del pool de conexiones, latencia p95, el punto donde empiezan los 5xx |
@@ -240,7 +240,8 @@ Algunas piezas con las que quedé contento:
 
 **🔬 Side lab — CyberLab** · un banco de RF y bus CAN donde estoy aprendiendo detección — interferencia y
 suplantación GPS, intrusiones en el bus del vehículo, enlaces satelitales. Un chequeo solo cuenta cuando ya atrapó
-un caso malo conocido.
+un caso malo conocido. Los más nuevos comparan dos señales que deberían coincidir: el odómetro contra el GPS,
+el toque de una tarjeta contra si de verdad hay alguien ahí. Por ahora, probados con datos sintéticos.
 
 ![Detección como Código](https://img.shields.io/badge/Detecci%C3%B3n%20como%20C%C3%B3digo-1a1b27?style=flat-square&logoColor=f7768e)
 ![SDR](https://img.shields.io/badge/SDR%20%C2%B7%20RF-1a1b27?style=flat-square&logoColor=7aa2f7)
@@ -302,8 +303,8 @@ pruebas de campo.
 
 <img src="https://skillicons.dev/icons?i=react,ts&theme=dark" height="48" />
 
-![React Native](https://img.shields.io/badge/React%20Native%200.85-1a1b27?style=flat-square&logo=react&logoColor=7dcfff)
-![Expo](https://img.shields.io/badge/Expo%20SDK%2056-1a1b27?style=flat-square&logo=expo&logoColor=ffffff)
+![React Native](https://img.shields.io/badge/React%20Native%200.88-1a1b27?style=flat-square&logo=react&logoColor=7dcfff)
+![Expo](https://img.shields.io/badge/Expo%20SDK%2058-1a1b27?style=flat-square&logo=expo&logoColor=ffffff)
 ![EAS](https://img.shields.io/badge/EAS%20Build-1a1b27?style=flat-square&logo=expo&logoColor=bb9af7)
 ![Play Store](https://img.shields.io/badge/Play%20Console%20%C2%B7%20TestFlight-1a1b27?style=flat-square&logo=googleplay&logoColor=9ece6a)
 
