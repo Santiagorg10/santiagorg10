@@ -19,7 +19,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=7aa2f7&center=true&vCenter=true&width=680&lines=Building+a+full+ERP+from+scratch+%F0%9F%8F%97%EF%B8%8F;336+tables+%C2%B7+1%2C327+endpoints+%C2%B7+zero+Alembic+migrations;Python+%7C+FastAPI+%7C+React+%7C+React+Native+%7C+Docker;Fleet+telemetry+%C2%B7+self-hosted+CI%2FCD+%C2%B7+on-prem+AI;Parametric+CAD+in+Fusion+360+%F0%9F%90%BE;FPV+freestyle+pilot+%F0%9F%9A%81+%C2%B7+Betaflight+%C2%B7+PID+tuning;Aeronautical+Engineering+student+%E2%9C%88%EF%B8%8F;Medell%C3%ADn%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=7aa2f7&center=true&vCenter=true&width=680&lines=Building+a+full+ERP+from+scratch+%F0%9F%8F%97%EF%B8%8F;336+tables+%C2%B7+1%2C533+endpoints+%C2%B7+zero+Alembic+migrations;Python+%7C+FastAPI+%7C+React+%7C+React+Native+%7C+Docker;Fleet+telemetry+%C2%B7+self-hosted+CI%2FCD+%C2%B7+on-prem+AI;Parametric+CAD+in+Fusion+360+%F0%9F%90%BE;FPV+freestyle+pilot+%F0%9F%9A%81+%C2%B7+Betaflight+%C2%B7+PID+tuning;Aeronautical+Engineering+student+%E2%9C%88%EF%B8%8F;Medell%C3%ADn%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" />
 </div>
 
 ---
@@ -67,18 +67,16 @@ inputs, not afterthoughts, so correctness and auditability matter more than movi
 <table>
   <tr>
     <td align="center"><img src="https://img.shields.io/badge/336-PostgreSQL%20Tables-7aa2f7?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/1%2C327-REST%20Endpoints-bb9af7?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/68-FastAPI%20Routers-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/1%2C533-REST%20Endpoints-bb9af7?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/78-FastAPI%20Routers-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/370-React%20%2B%20TS%20Modules-ff9e64?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/195K-LOC%20Python-7dcfff?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/372-Self--Heal%20Hooks-f7768e?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/767-React%20%2B%20TS%20Modules-ff9e64?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/416K-LOC%20Python-7dcfff?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/540%2B-Self--Heal%20Hooks-f7768e?style=for-the-badge&labelColor=1a1b27" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/38-RBAC%20Scopes-e0af68?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/2%2C200%2B-Backend%20Tests-7aa2f7?style=for-the-badge&labelColor=1a1b27" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/Zero-Alembic%20Migrations-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
+    <td align="center" colspan="3"><img src="https://img.shields.io/badge/41-RBAC%20Scopes-e0af68?style=for-the-badge&labelColor=1a1b27" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Zero-Alembic%20Migrations-9ece6a?style=for-the-badge&labelColor=1a1b27" /></td>
   </tr>
 </table>
 
@@ -91,9 +89,11 @@ inputs, not afterthoughts, so correctness and auditability matter more than movi
 A few pieces I'm happy with:
 
 - **Digital signatures** — 25 signable document types through one dispatch engine, with OTP / PIN / biometric tiers and RFC 3161 timestamping, sized to the proportionality rule in Decreto 2364/2012.
-- **FUEC & roadside verification** — trip documents generate a 21-digit consecutivo per the MinTransporte formula, race-safe under advisory locks, and print a QR a police check can validate without platform credentials.
+- **FUEC & roadside verification** — trip documents generate a 21-digit consecutivo per the MinTransporte formula, race-safe under advisory locks, and print a QR a police check can validate without platform credentials. Before issuing one, the screen now says what is still missing.
 - **Historical integrity** — records Colombian law requires to survive can't be deleted; list endpoints serialize nested snapshots, so archiving a parent never blanks the history that referenced it.
-- **Zero-trust RBAC** — a standing census test classifies every one of the 1,327 endpoints and keeps the un-gated count at exactly zero.
+- **Zero-trust RBAC** — a standing census test classifies every endpoint and keeps the un-gated count at exactly zero.
+- **On the road** — the driver app keeps working without signal: reports and photos wait on the phone and go out when it's back. An SOS reaches the office right away, and each client follows their own buses on a map of the day.
+- **Moving the history in** — old spreadsheets, shared folders and earlier systems come in through loaders that do a dry run first and write only when the counts add up. Still under way.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -105,7 +105,7 @@ A few pieces I'm happy with:
 
 </div>
 
-> Teltonika FMC125 device edge, a detached Traccar engine, a forked operator console, a passenger PWA with background arrival push, and a thin FastAPI service for toll quoting, route rounds and road-following ETAs. A frozen, versioned telemetry contract is what the ERP consumes. Plus a small read-only tool that checks tracker config changes against an allowlist.
+> Teltonika FMC125 device edge, a detached Traccar engine, a forked operator console, a passenger PWA with background arrival push, and a thin FastAPI service for toll quoting, route rounds and road-following ETAs. A frozen, versioned telemetry contract is what the ERP consumes. An event from an on-board camera now arrives as a photo and a short clip, reviewed inside the ERP. Plus a small read-only tool that checks tracker config changes against an allowlist.
 
 <div align="center">
 
@@ -116,7 +116,7 @@ A few pieces I'm happy with:
 ![PWA](https://img.shields.io/badge/PWA%20%C2%B7%20Push-1a1b27?style=flat-square&logo=pwa&logoColor=bb9af7)
 ![Valhalla](https://img.shields.io/badge/Valhalla%20Routing-1a1b27?style=flat-square&logoColor=ff9e64)
 
-<sub>Hardware bench-validated · the app runs on a synthetic fleet while production ingress clears sign-off · 1,226 commits</sub>
+<sub>Our own trackers and camera are still on the bench · the real fleet is already on the map, through the current GPS provider · 4,606 commits</sub>
 
 </div>
 
@@ -126,7 +126,7 @@ A few pieces I'm happy with:
 
 </div>
 
-> The operational layer that ships every other project. Woodpecker CI with Docker-in-Docker isolation, Cloudflare Tunnel ingress so nothing needs a public port, Trivy scan-before-push, Syft SBOM and cosign signing. It's the sole publisher of the platform's images.
+> The operational layer that ships every other project. Woodpecker CI with Docker-in-Docker isolation, Cloudflare Tunnel ingress so nothing needs a public port, Trivy scan-before-push, Syft SBOM and cosign signing. It's the sole publisher of the platform's images. Every change takes the same path: tests on our own CI, then a scripted deploy, with a record of each.
 
 <div align="center">
 
@@ -137,7 +137,7 @@ A few pieces I'm happy with:
 ![cosign](https://img.shields.io/badge/Syft%20SBOM%20%C2%B7%20cosign-1a1b27?style=flat-square&logoColor=7dcfff)
 ![Grafana](https://img.shields.io/badge/Prometheus%20%C2%B7%20Grafana-1a1b27?style=flat-square&logo=grafana&logoColor=ff9e64)
 
-<sub>Operational · four repos onboarded · 1,749 commits</sub>
+<sub>Operational · seven repos onboarded · 6,347 commits</sub>
 
 </div>
 
@@ -147,7 +147,7 @@ A few pieces I'm happy with:
 
 </div>
 
-> The AI tier of Plataforma VIA, and the project I'm learning the most from right now. Local inference and a Graph-RAG pipeline over the company's regulated document vault, behind a gateway with scoped keys and a PII quarantine gate on every ingest. This data can't leave the building, so I built the local alternative instead of calling a cloud API — and documented every step like infrastructure, not experiments.
+> The AI tier of Plataforma VIA, and the project I'm learning the most from right now. Local inference and a Graph-RAG pipeline over the company's regulated document vault, behind a gateway with scoped keys and a PII quarantine gate on every ingest. This data can't leave the building, so I built the local alternative instead of calling a cloud API — and documented every step like infrastructure, not experiments. The first version is already retired; the new one builds every night and publishes only if it passes its own exam, which includes questions where it has to admit it doesn't know.
 
 <div align="center">
 
@@ -160,7 +160,7 @@ A few pieces I'm happy with:
 ![bge-m3](https://img.shields.io/badge/bge--m3%20embeddings-1a1b27?style=flat-square&logoColor=7dcfff)
 ![LiteLLM](https://img.shields.io/badge/LiteLLM%20Gateway-1a1b27?style=flat-square&logoColor=ff9e64)
 
-<sub>Inference and retrieval running · wiring it into the platform's copilot · 285 commits</sub>
+<sub>Inference running · new retrieval in nightly tests · wiring it into the platform's copilot · 2,735 commits</sub>
 
 </div>
 
@@ -170,7 +170,7 @@ A few pieces I'm happy with:
 
 </div>
 
-> Moving the company's mail and calendar off per-seat pricing, so everyone can have an account — drivers included, eventually. Self-hosted, and the live domain stays untouched until the cutover is proven.
+> Moving the company's mail and calendar off per-seat pricing, so everyone can have an account — drivers included, eventually. Self-hosted, and the live domain stays untouched until the cutover is proven. In the lab it already sends, receives, shares calendars, and has been restored from its own backup.
 
 <div align="center">
 
@@ -178,7 +178,7 @@ A few pieces I'm happy with:
 ![DNS](https://img.shields.io/badge/SPF%20%C2%B7%20DKIM%20%C2%B7%20DMARC-1a1b27?style=flat-square&logoColor=9ece6a)
 ![Linux](https://img.shields.io/badge/Linux%20VPS-1a1b27?style=flat-square&logo=linux&logoColor=e0af68)
 
-<sub>Foundation phase · nothing live yet · 177 commits</sub>
+<sub>Foundation phase · nothing live yet · 2,065 commits</sub>
 
 </div>
 
@@ -188,7 +188,7 @@ A few pieces I'm happy with:
 
 </div>
 
-> My own tooling hub: a React/Vite SPA over a local model fleet, a graph-RAG knowledge base, phase ledgers and usage observability. Mostly where I keep my own workflow honest.
+> My own tooling hub: a React/Vite SPA over a local model fleet, a graph-RAG knowledge base, phase ledgers and usage observability. It now opens on one page: what's running, what's waiting for me, and what went quiet. Mostly where I keep my own workflow honest.
 
 <div align="center">
 
@@ -197,7 +197,7 @@ A few pieces I'm happy with:
 ![LightRAG](https://img.shields.io/badge/Graph--RAG%20%2B%20BM25-1a1b27?style=flat-square&logoColor=bb9af7)
 ![Ollama](https://img.shields.io/badge/Local%20Model%20Fleet-1a1b27?style=flat-square&logo=ollama&logoColor=ffffff)
 
-<sub>Running daily · 1,388 commits</sub>
+<sub>Running daily · 7,967 commits</sub>
 
 </div>
 
@@ -205,12 +205,12 @@ A few pieces I'm happy with:
 
 ## 🖧 &nbsp;Infrastructure & Operations
 
-> **Two tiers, on purpose.** An on-prem server does the compute — ERP, CI and the AI stack — behind a Cloudflare Tunnel with **no public ports at all**. A small edge VPS abroad does the things a tunneled box fundamentally can't: hold a real public IP, *not* share fate with the office's power and fiber, and host the estate's single sanctioned public listener — the fleet's raw-TCP GPS ingress, rate-limited and connection-capped.
+> **Two tiers, on purpose.** An on-prem server does the compute — ERP, CI and the AI stack — behind a Cloudflare Tunnel with **no public ports at all**. A small edge VPS abroad does the things a tunneled box fundamentally can't: hold a real public IP, *not* share fate with the office's power and fiber, and take in what has to arrive from the internet, starting with the fleet's GPS signal.
 
 | | |
 |---|---|
 | **On-prem** | Ubuntu 24.04 · OPNsense micro-segmentation · Docker Compose · Tailscale mesh · Cloudflare Tunnel + Access, GitHub SSO, webhook HMAC verification |
-| **Edge VPS** | Public-edge + off-site tier · key-only SSH · UFW · ops reachable only over the tailnet · **off-box uptime monitoring**, so the monitor doesn't die in the outage it's supposed to report |
+| **Edge VPS** | A real public address abroad · **off-box uptime monitoring**, so the monitor doesn't die in the outage it's supposed to report · the off-site copy of the backups |
 | **Disaster recovery** | Nightly **client-encrypted restic** to the off-site box over Tailscale · **RPO ≤ 24 h · RTO ~1–2 min** — measured in a real restore drill, not assumed. A backup you've never restored isn't a backup |
 | **Observability** | Prometheus · Grafana · Alertmanager · node-exporter · cAdvisor · Uptime-Kuma · push alerting · a fate-independent dead-man's heartbeat |
 | **Capacity** | A k6 harness that *measures* the real concurrent-user ceiling — connection-pool saturation, p95 latency, the point where 5xx starts |
@@ -228,14 +228,14 @@ A few pieces I'm happy with:
 
 </div>
 
-<div align="center">
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
 **🔬 Side lab — CyberLab** · an RF and CAN-bus bench where I'm learning detection — GPS jamming and spoofing,
 vehicle-bus intrusions, satellite links. A check only counts once it has caught a known-bad case.
+The newest ones compare two signals that should agree: the odometer against the GPS, a card tap against
+whether anyone is standing there. Tested on synthetic data so far.
 
 ![Detection as Code](https://img.shields.io/badge/Detection%20as%20Code-1a1b27?style=flat-square&logoColor=f7768e)
 ![SDR](https://img.shields.io/badge/SDR%20%C2%B7%20RF-1a1b27?style=flat-square&logoColor=7aa2f7)
@@ -296,8 +296,8 @@ verified interference-clean in every position, now in field-test prep.
 
 <img src="https://skillicons.dev/icons?i=react,ts&theme=dark" height="48" />
 
-![React Native](https://img.shields.io/badge/React%20Native%200.85-1a1b27?style=flat-square&logo=react&logoColor=7dcfff)
-![Expo](https://img.shields.io/badge/Expo%20SDK%2056-1a1b27?style=flat-square&logo=expo&logoColor=ffffff)
+![React Native](https://img.shields.io/badge/React%20Native%200.88-1a1b27?style=flat-square&logo=react&logoColor=7dcfff)
+![Expo](https://img.shields.io/badge/Expo%20SDK%2058-1a1b27?style=flat-square&logo=expo&logoColor=ffffff)
 ![EAS](https://img.shields.io/badge/EAS%20Build-1a1b27?style=flat-square&logo=expo&logoColor=bb9af7)
 ![Play Store](https://img.shields.io/badge/Play%20Console%20%C2%B7%20TestFlight-1a1b27?style=flat-square&logo=googleplay&logoColor=9ece6a)
 
